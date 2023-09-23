@@ -21,10 +21,9 @@ Android - Linux - macOS - Windows - Alteres
 * Glossario: Translatewiki - Mozilla Pontoon
 
 ### Altere guidas (ligamines externe):
-* TranslateWiki
-* GNOME
-* Fedora
-* Ubuntu
+* [Translatewiki](https://translatewiki.net/wiki/Portal:Ia)
+* [GNOME e Fedora](https://fedoraproject.org/wiki/L10N_Interlingua_Team)
+* [Ubuntu](https://wiki.ubuntu.com/UbuntuInterlinguaTranslators)
 
 
 ### Applicationes web
