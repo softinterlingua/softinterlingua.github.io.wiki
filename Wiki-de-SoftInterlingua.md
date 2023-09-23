@@ -8,6 +8,10 @@ Benvenite al Wiki de SoftInterlingua.
 * Ressources
 * I want to learn interlingua...
 
+## Activar le supporto de interlingua in:
+Android - Linux - macOS - Windows - Alteres
+
+
 
 ## Utensiles de traduction
 ### Guidas de stylo
@@ -16,7 +20,7 @@ Benvenite al Wiki de SoftInterlingua.
 * Traductiones de software non libere
 * Glossario: Translatewiki - Mozilla Pontoon
 
-###Altere guidas (ligamines externe):
+### Altere guidas (ligamines externe):
 * TranslateWiki
 * GNOME
 * Fedora
@@ -47,5 +51,8 @@ Benvenite al Wiki de SoftInterlingua.
 * Debian
 * Translation Project
 
+## Mobile (Android / iOS / Linux mobile)
+
+## Scriptorio (Windows / macOS / GNU/Linux / Alteres)
 
 
