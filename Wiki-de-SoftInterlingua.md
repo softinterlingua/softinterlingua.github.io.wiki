@@ -20,10 +20,15 @@ Benvenite al Wiki de SoftInterlingua.
 
 # Projectos
 
-Le plus importante
+## Le plus importante
 
 * Mozilla
 * GNOME
+* KDE
+* LibreOffice
+* Ubuntu
+* Debian
+* Translation Project
 
 
 
