@@ -42,11 +42,16 @@ Android - Linux - macOS - Windows - Alteres
 
 ## Le plus importante
 
+Pro que le traduction de iste projectos es vital...
+
 * Mozilla
 * GNOME
 * KDE
 * LibreOffice
+
+* Fedora
 * Ubuntu
+* Linux Mint
 * Debian
 * Translation Project
 
