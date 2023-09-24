@@ -9,19 +9,19 @@ Tu pote usar le programmas traducite in interlingua in qualcunque systema de ope
 
 ## Linux (distributiones mobile)
 
-### Tote le distributiones
 
-
-### Ubuntu e derivates
-
-### Fedora e derivates
 
 
 # Systemas de operation de scriptorio
 
 ## Linux
 
-...
+### Tote le distributiones
+
+
+### Ubuntu e derivates
+
+### Fedora e derivates
 
 ## Windows 
 
