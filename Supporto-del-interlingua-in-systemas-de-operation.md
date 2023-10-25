@@ -22,7 +22,7 @@ Pressa le button "Add"
 7. Adde novemente le parametros previe, adde "France" in le quadro "Country". Es un bon idea adder al lista le lingua que tu usa in tu apparato (en-US, es, it, fr...)  
 
 Le cambio es automatic, ma in alicun apparatos le configuration poterea non esser salveguardate in le sequente reinitio.
-
+8. (Optional) Disactiva le modo disveloppator.
 
 
 
