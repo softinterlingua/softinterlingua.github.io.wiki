@@ -13,6 +13,10 @@ i.e. ("Aperi iste file quando...", (Cancellar)(Aperir))
 * Usa le [terminologia e glossario de traduction de TranslateWiki](https://translatewiki.net/wiki/Portal:Ia#Consistentia_in_traduction) e/o le section de Glossario de iste pagina.
 
 # Instructiones specific
+1. Subscribe te al lista de localisation [l10n-at-global.libreoffice.org](https://www.libreoffice.org/get-help/mailing-lists/) de LibreOffice
+2. Aperi un conto in [TDF Weblate](https://translations.documentfoundation.org) (pro traducer le apps de LibreOffice) e in [Hosted Weblate](https://hosted.weblate.org) (pro le apps de Collabora Office)
+3. Quando tu conto es activate, tu pote adder suggestiones de traduction in ambe projectos, que essera revidite e approbate. Es possibile que tu nos pote demandar permissiones de salveguardar e deler traductiones si tu contribution es importante.
+4. Tu potera testar le traductiones quando les compilationes nightly de LibreOffice sia active.
 
 # Prioritates
 Nos recommenda traducer le modulos in le sequente ordine.
@@ -29,7 +33,7 @@ Nos recommenda traducer le modulos in le sequente ordine.
 
 
 # Modulos a traducer
-## LibreOffice
+## [LibreOffice](https://translations.documentfoundation.org/languages/ia/)
 * android-viewer: Visualisator de documentos OpenDocument pro Android
 * Impress remote: Controlo remote pro le app Impress
 * LibreOffice UI (master): Applicationes de scriptorio
@@ -43,13 +47,18 @@ Nos recommenda traducer le modulos in le sequente ordine.
 
 ### Optional:
 User guides experiment: Traduction experimental de guidas de producto publicate in PDF e libro de papiro que poterea non esser usate in production. Le equipa de l10n de LibreOffice suggere non traducer isto. Si nos vole continuar, illo essera a nostre proprie risco.
-## Collabora Online
+## [Collabora Online](https://hosted.weblate.org/projects/collabora-online/-/ia/)
 * UI: Interfacie web
 * Alfresco extensions
 * Android app: Application pro vider e modificar documentos, folios de calculo e presentationes
 * Android lib
 * iOS app
 
+# Glossario
+Nos usa le glossario de TranslateWiki, sed nos ha un glossario de parolas specific pro iste projecto.
+
+A:
+* AutoText: Texto automatic
 
 # Ligamines
 [Collabora Online](https://www.collaboraonline.com)
