@@ -36,12 +36,12 @@ Nos recommenda traducer le modulos in le sequente ordine.
 * LibreOffice Help (master): Adjuta del applicationes de scriptorio
 * website: solmente le modulos libreoffice site (hugo) e extensions.
 * wollmux template system
-Non traducer le sequente modulos:
+### Non traducer le sequente modulos:
 * LibreOffice UI 7.6/24.2/24.8/...etc. (Le catenas es replicate ab le "master", nos debera modificar lo solmente pro facer correctiones)
 * LibreOffice Help 7.6/24.2/24.8/...etc.
 * website: newdesign (es le sito actual que essera reimplaciate per le version "hugo")
 
-Optional:
+### Optional:
 User guides experiment: Traduction experimental de guidas de producto publicate in PDF e libro de papiro que poterea non esser usate in production. Le equipa de l10n de LibreOffice suggere non traducer isto. Si nos vole continuar, illo essera a nostre proprie risco.
 ## Collabora Online
 * UI: Interfacie web
