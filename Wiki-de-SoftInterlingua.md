@@ -59,4 +59,10 @@ Pro que le traduction de iste projectos es vital...
 
 ## Scriptorio (Windows / macOS / GNU/Linux / Alteres)
 
+## Antiprojectos
+Iste es le projectos cuje gestores de proyecto ha refusate adder interlingua a lor linguas supportate per varie motivos.
+There is a list of projects whose project managers refused to add interlingua to their supported languages lists due to various reasons. 
+
+* Lista de antiprojectos / Antiprojects list
+* For the project developers and managers
 
