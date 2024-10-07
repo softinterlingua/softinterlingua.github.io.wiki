@@ -42,7 +42,7 @@ Nos recommenda traducer le modulos in le sequente ordine.
 * wollmux template system
 ### Non traducer le sequente modulos:
 * LibreOffice UI 7.6/24.2/24.8/...etc. (Le catenas es replicate ab le "master", nos debera modificar lo solmente pro facer correctiones)
-* LibreOffice Help 7.6/24.2/24.8/...etc.
+* LibreOffice Help 7.6/24.2/24.8/...etc. (solmente le "master")
 * website: newdesign (es le sito actual que essera reimplaciate per le version "hugo")
 
 ### Optional:
@@ -59,9 +59,12 @@ Nos usa le glossario de TranslateWiki, sed nos ha un glossario de parolas specif
 
 A:
 * AutoText: Texto automatic
+
 C:
 * Cell: Cella
+
 H:
-*Hyperlink: Hyperligamine
+* Hyperlink: Hyperligamine
+
 # Ligamines
 [Collabora Online](https://www.collaboraonline.com)
