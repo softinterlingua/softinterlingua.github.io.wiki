@@ -59,6 +59,9 @@ Nos usa le glossario de TranslateWiki, sed nos ha un glossario de parolas specif
 
 A:
 * AutoText: Texto automatic
-
+C:
+* Cell: Cella
+H:
+*Hyperlink: Hyperligamine
 # Ligamines
 [Collabora Online](https://www.collaboraonline.com)
