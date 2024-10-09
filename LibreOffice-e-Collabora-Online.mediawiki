@@ -3,14 +3,6 @@
 LibreOffice es un suite de applicationes de officio gratuite e libere. Il contine un processator de texto (Writer), folio de calculo (Calc), Presentationes (Impress), designo (Draw), base de datos (Base) e altere functionalitates.
 Collabora Online es le suite de officio in linea e libere basate sur LibreOffice e include supporto de applicationes web e pro Android e iOS. Tamben ha un version de pagamento del suite de scriptorio.
 
-# Guida de stilo
-
-* Usa particulas grammatic representate in le Interlingua-English Dictionary (IED) e adhere al variantes plus costumari in communicationes e traductiones moderne. Frequentemente iste particulas es in parentheses quadrate in le IED.
-* Usa le parola "tu" in loco de "you, your" in traduction de messages in programmas e contento de web. Evita "tu" e "vos" in documentation technic, usa le formas impersonal con le parola "on" o phrases passive.
-* Omitte "please" in traduction de messages in programmas e documentation technic.
-* Usa le modo imperative in instructiones e le modo infinitive in elementos de interfacie de usator (menu, etiquettas de buttones, etc.) 
-i.e. ("Aperi iste file quando...", (Cancellar)(Aperir))
-* Usa le [terminologia e glossario de traduction de TranslateWiki](https://translatewiki.net/wiki/Portal:Ia#Consistentia_in_traduction) e/o le section de Glossario de iste pagina.
 
 # Instructiones specific
 1. Subscribe te al lista de localisation [l10n-at-global.libreoffice.org](https://www.libreoffice.org/get-help/mailing-lists/) de LibreOffice
@@ -53,6 +45,15 @@ User guides experiment: Traduction experimental de guidas de producto publicate 
 * Android app: Application pro vider e modificar documentos, folios de calculo e presentationes
 * Android lib
 * iOS app
+# Guida de stilo
+
+* Usa particulas grammatic representate in le Interlingua-English Dictionary (IED) e adhere al variantes plus costumari in communicationes e traductiones moderne. Frequentemente iste particulas es in parentheses quadrate in le IED
+
+* Usa le parola "tu" in loco de "you, your" in traduction de messages in programmas e contento de web. Evita "tu" e "vos" in documentation technic, usa le formas impersonal con le parola "on" o phrases passive.
+* Omitte "please" in traduction de messages in programmas e documentation technic.
+* Usa le modo imperative in instructiones e le modo infinitive in elementos de interfacie de usator (menu, etiquettas de buttones, etc.) 
+i.e. ("Aperi iste file quando...", (Cancellar)(Aperir))
+* Usa le [terminologia e glossario de traduction de TranslateWiki](https://translatewiki.net/wiki/Portal:Ia#Consistentia_in_traduction) e/o le section de Glossario de iste pagina.
 
 # Glossario
 Nos usa le glossario de TranslateWiki, sed nos ha un glossario de parolas specific pro iste projecto.
