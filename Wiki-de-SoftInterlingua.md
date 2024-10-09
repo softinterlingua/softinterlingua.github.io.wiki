@@ -45,16 +45,16 @@ Android - Linux - macOS - Windows - Alteres
 Pro que le traduction de iste projectos es vital...
 
 * Mozilla
+* LibreOffice
+* VLC
 * GNOME
 * KDE
-* LibreOffice
 
 * Fedora
 * Ubuntu
 * Linux Mint
 * Debian
 * Translation Project
-* VLC
 
 ## Mobile (Android / iOS / Linux mobile)
 
