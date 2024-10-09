@@ -54,6 +54,7 @@ Pro que le traduction de iste projectos es vital...
 * Linux Mint
 * Debian
 * Translation Project
+* VLC
 
 ## Mobile (Android / iOS / Linux mobile)
 
