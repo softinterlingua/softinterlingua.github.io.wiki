@@ -1,0 +1,5 @@
+* VLC
+* Brave
+* AnkiDroid
+
+* OnlyOffice
