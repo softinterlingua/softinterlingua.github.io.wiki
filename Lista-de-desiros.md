@@ -12,7 +12,8 @@
 * Weblate
 
 ***
-
+* Inkscape
+* Darktable
 * OnlyOffice
 * Blender
 * Ardour
