@@ -1,7 +1,7 @@
 
-Tu pote usar le programmas traducite in interlingua in qualcunque systema de operation, ma nulle systema ha supporto plen del lingua. Nos pote activar lo in forma manual.
+Tu pote usar le programmas traducite in interlingua in qualcunque systema operative, ma nulle systema ha supporto plen del lingua. Nos pote activar lo in forma manual.
 
-# Systemas de operation mobile
+# Systemas operative mobile
 
 ## Android
 
@@ -37,7 +37,7 @@ Le cambio es automatic, ma in alicun apparatos le configuration poterea non esse
 
 
 
-# Systemas de operation de scriptorio
+# Systemas operative de scriptorio
 
 ## Linux
 
