@@ -4,6 +4,7 @@
 * LibreOffice e Collabora Office (finir le traduction) 
 * Vivaldi
 * NewPipe (finir)
+* RiMusic (finir)
 
 ***
 * Koreader
